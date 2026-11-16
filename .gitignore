@@ -1,0 +1,7 @@
+backend/data/processed_ratings.csv
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.ipynb_checkpoints/
